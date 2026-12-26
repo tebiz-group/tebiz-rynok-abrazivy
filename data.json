@@ -1,0 +1,62 @@
+{
+ "hub": "abrazivy",
+ "url": "https://tebiz.ru/abrazivy",
+ "publisher": "Tebiz Group",
+ "license": "CC-BY-4.0",
+ "reports": [
+  {
+   "slug": "rynok-abrazivnykh-materialov-v-rossii",
+   "title": "Анализ рынка абразивных материалов в России",
+   "label": "Абразивные материалы",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnykh-materialov-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnykh-diskov-v-rossii",
+   "title": "Анализ рынка абразивных дисков в России",
+   "label": "Абразивные диски",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnykh-diskov-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnykh-krugov-v-rossii",
+   "title": "Анализ рынка абразивных кругов в России",
+   "label": "Абразивные круги",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnykh-krugov-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnoj-bumagi-v-rossii",
+   "title": "Анализ рынка абразивной бумаги в России",
+   "label": "Абразивная бумага",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnoj-bumagi-v-rossii"
+  },
+  {
+   "slug": "rynok-shlifovalnykh-lent-v-rossii",
+   "title": "Анализ рынка шлифовальных лент в России",
+   "label": "Шлифовальные ленты",
+   "url": "https://tebiz.ru/mi/rynok-shlifovalnykh-lent-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnogo-poroshka-v-rossii",
+   "title": "Анализ рынка абразивного порошка в России",
+   "label": "Абразивный порошок",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnogo-poroshka-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnoj-pasty-v-rossii",
+   "title": "Анализ рынка абразивной пасты в России",
+   "label": "Абразивная паста",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnoj-pasty-v-rossii"
+  },
+  {
+   "slug": "rynok-peskostrujnykh-abrazivov-v-rossii",
+   "title": "Анализ рынка пескоструйных абразивов в России",
+   "label": "Пескоструйные абразивы",
+   "url": "https://tebiz.ru/mi/rynok-peskostrujnykh-abrazivov-v-rossii"
+  },
+  {
+   "slug": "rynok-abrazivnykh-setek-v-rossii",
+   "title": "Анализ рынка абразивных сеток в России",
+   "label": "Абразивные сетки",
+   "url": "https://tebiz.ru/mi/rynok-abrazivnykh-setek-v-rossii"
+  }
+ ]
+}
