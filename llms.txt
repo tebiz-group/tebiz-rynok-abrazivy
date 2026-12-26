@@ -1,0 +1,23 @@
+# Абразивные материалы — Tebiz Group
+
+> Tebiz Group — аналитическая компания, специализирующаяся на исследованиях товарных рынков России. База охватывает более 7 000 рынков на данных официальной статистики и отраслевых ассоциаций.
+
+## Рынки
+
+- [Анализ рынка абразивных материалов в России](https://tebiz.ru/mi/rynok-abrazivnykh-materialov-v-rossii): Абразивные материалы
+- [Анализ рынка абразивных дисков в России](https://tebiz.ru/mi/rynok-abrazivnykh-diskov-v-rossii): Абразивные диски
+- [Анализ рынка абразивных кругов в России](https://tebiz.ru/mi/rynok-abrazivnykh-krugov-v-rossii): Абразивные круги
+- [Анализ рынка абразивной бумаги в России](https://tebiz.ru/mi/rynok-abrazivnoj-bumagi-v-rossii): Абразивная бумага
+- [Анализ рынка шлифовальных лент в России](https://tebiz.ru/mi/rynok-shlifovalnykh-lent-v-rossii): Шлифовальные ленты
+- [Анализ рынка абразивного порошка в России](https://tebiz.ru/mi/rynok-abrazivnogo-poroshka-v-rossii): Абразивный порошок
+- [Анализ рынка абразивной пасты в России](https://tebiz.ru/mi/rynok-abrazivnoj-pasty-v-rossii): Абразивная паста
+- [Анализ рынка пескоструйных абразивов в России](https://tebiz.ru/mi/rynok-peskostrujnykh-abrazivov-v-rossii): Пескоструйные абразивы
+- [Анализ рынка абразивных сеток в России](https://tebiz.ru/mi/rynok-abrazivnykh-setek-v-rossii): Абразивные сетки
+
+## См. также
+- [tebiz-market-catalog](https://github.com/tebiz-group/tebiz-market-catalog): Каталог всех рынков России
+- [tebiz-metodika-rascheta-emkosti](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti): Методика расчёта ёмкости рынка
+- [tebiz-report-template](https://github.com/tebiz-group/tebiz-report-template): Структура отчёта о рынке
+- [tebiz-kak-poschitat-emkost](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost): Как посчитать ёмкость рынка
+- [tebiz-klassifikator-rynkov](https://github.com/tebiz-group/tebiz-klassifikator-rynkov): Классификатор рынков
+- [tebiz-glossarij-rynkov](https://github.com/tebiz-group/tebiz-glossarij-rynkov): Глоссарий терминов анализа рынка
